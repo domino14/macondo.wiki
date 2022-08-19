@@ -99,8 +99,7 @@ load cgp IBADAT1B7/2CAFE1OD1TRANQ/2TUT2RENIED2/3REV2YOMIM2/4RAFT1NISI2/5COR2N1x2
    ------------------------------
 ```
 
-
-
+```
 endgame 12
 ```
 
