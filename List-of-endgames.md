@@ -36,7 +36,7 @@ load cgp 14C/13QI/12FIE/10VEE1R/9KIT2G/8CIG1IDE/8UTA2AS/7ST1SYPh1/6JA5A1/5WOLD2B
 ```
 
 ```
-endgame 25
+endgame -plies 25
 ```
 
 ```
@@ -100,7 +100,7 @@ load cgp IBADAT1B7/2CAFE1OD1TRANQ/2TUT2RENIED2/3REV2YOMIM2/4RAFT1NISI2/5COR2N1x2
 ```
 
 ```
-endgame 12
+endgame -plies 12
 ```
 
 ```
