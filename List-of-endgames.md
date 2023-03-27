@@ -126,6 +126,7 @@ Note that Macondo can solve both these endgames very fast (within 3-6 seconds on
 
 This one takes over a day to solve as of 3/26/23. This is a good candidate for speeding up.
 
+```
 macondo> load cgp 4EXODE6/1DOFF1KERATIN1U/1OHO8YEN/1POOJA1B3MEWS/5SQUINTY2A/4RHINO1e3V/2B4C2R3E/GOAT1D1E2ZIN1d/1URACILS2E4/1PIG1S4T4/2L2R4T4/2L2A1GENII3/2A2T1L7/5E1A7/5D1M7 AEEIRUW/V 410/409 0 lex CSW19;
 
    A B C D E F G H I J K L M N O     ->              player1  AEEIRUW  410
@@ -168,7 +169,9 @@ plies 12, maxtime 0, maxnodes 0
 14|  -       E   A   "       -   |
 15|=     '   D   M       '     = |
    ------------------------------
+```
 
+```jsonl
 {"level":"info","initialHashKey":386337752410212050,"time":"2023-03-24T23:18:25-04:00","message":"starting-zobrist-key"}
 {"level":"info","time":"2023-03-24T23:18:25-04:00","message":"-- Spread swing estimate found after 1 plies: 33.000000"}
 {"level":"info","time":"2023-03-24T23:18:25-04:00","message":" 1) 15A WEIRE."}
@@ -253,6 +256,9 @@ plies 12, maxtime 0, maxnodes 0
 {"level":"info","time":"2023-03-26T08:24:47-04:00","message":" 8) (Pass)"}
 {"level":"info","time":"2023-03-26T08:24:47-04:00","message":" 9) 10I EW."}
 {"level":"info","time-elapsed-sec":119182.060219869,"passprune-plays":3424041804,"time":"2023-03-26T08:24:47-04:00","message":"solve-returning"}
+```
+
+```
 Best sequence has a spread difference of 72
 Best sequence:
 1) 11J I.
@@ -264,3 +270,4 @@ Best sequence:
 7)  3F RE
 8) (Pass)
 9) 10I EW.
+```
