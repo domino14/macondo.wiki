@@ -120,6 +120,50 @@ Best sequence:
 
 Note that Macondo can solve both these endgames very fast (within 3-6 seconds on my home computer) because the tree of options is very small.
 
+#### Another 0-pt play
+
+```
+macondo> load cgp 14B/2V1J8LI/2U1OM6TAN/2GOWANS3RIDE/2HIERATIC1ELL1/4DE1O1E1I1E1/7L1TOFFS1/2ZABAIONES1I2/2AM3N2T1R2/2PUDU1S2R4/9TAU3/4QADI1OK4/5XENOGAmY2/4VEE8/6PHT6 CGNOWY?/EEIRR 368/395 0 lex NWL20;
+
+   A B C D E F G H I J K L M N O     ->              player1  ?CGNOWY  368
+   ------------------------------                    player2           395
+ 1|=     '       =       '     B |
+ 2|  - V   J "       "       L I |   Bag + unseen: (5)
+ 3|    U   O M '   '       T A N |
+ 4|'   G O W A N S       R I D E |   E E I R R 
+ 5|    H I E R A T I C - E L L   |
+ 6|  "     D E   O   E   I   E   |
+ 7|    '       ' L ' T O F F S   |
+ 8|=   Z A B A I O N E S ' I   = |
+ 9|    A M     ' N '   T   R     |
+10|  " P U D U   S   " R     "   |   Turn 0:
+11|        -         T A U       |
+12|'     - Q A D I   O K -     ' |
+13|    -     X E N O G A m Y     |
+14|  -     V E E     "       -   |
+15|=     '     P H T     '     = |
+   ------------------------------
+```
+
+```
+> endgame -plies 11
+```
+
+```
+Best sequence has a spread difference of 29
+Best sequence:
+1)  3B N.
+2)  2A RE.
+3)  9B G..
+4)  9B ...E
+5) L13 .y
+6) I13 .R.
+7) 15L COWY
+```
+
+
+
+
 ### Tough endgames
 
 #### Nigel vs Eldar 2019 Worlds
