@@ -119,3 +119,148 @@ Best sequence:
 ```
 
 Note that Macondo can solve both these endgames very fast (within 3-6 seconds on my home computer) because the tree of options is very small.
+
+### Tough endgames
+
+#### Nigel vs Eldar 2019 Worlds
+
+This one takes over a day to solve as of 3/26/23. This is a good candidate for speeding up.
+
+macondo> load cgp 4EXODE6/1DOFF1KERATIN1U/1OHO8YEN/1POOJA1B3MEWS/5SQUINTY2A/4RHINO1e3V/2B4C2R3E/GOAT1D1E2ZIN1d/1URACILS2E4/1PIG1S4T4/2L2R4T4/2L2A1GENII3/2A2T1L7/5E1A7/5D1M7 AEEIRUW/V 410/409 0 lex CSW19;
+
+   A B C D E F G H I J K L M N O     ->              player1  AEEIRUW  410
+   ------------------------------                    player2           409
+ 1|=     ' E X O D E     '     = |
+ 2|  D O F F " K E R A T I N - U |   Bag + unseen: (1)
+ 3|  O H O     '   '       Y E N |
+ 4|' P O O J A   B       M E W S |   V 
+ 5|        - S Q U I N T Y     A |
+ 6|  "     R H I N O " e     " V |
+ 7|    B       ' C '   R   '   E |
+ 8|G O A T   D   E     Z I N   d |
+ 9|  U R A C I L S '   E   '     |
+10|  P I G   S       " T     "   |   Turn 0:
+11|    L   - R         T         |
+12|'   L -   A   G E N I I     ' |
+13|    A     T ' L '       -     |
+14|  -       E   A   "       -   |
+15|=     '   D   M       '     = |
+   ------------------------------
+
+macondo> endgame -plies 12
+plies 12, maxtime 0, maxnodes 0
+
+   A B C D E F G H I J K L M N O     ->              player1  AEEIRUW  410
+   ------------------------------                    player2           409
+ 1|=     ' E X O D E     '     = |
+ 2|  D O F F " K E R A T I N - U |   Bag + unseen: (1)
+ 3|  O H O     '   '       Y E N |
+ 4|' P O O J A   B       M E W S |   V 
+ 5|        - S Q U I N T Y     A |
+ 6|  "     R H I N O " e     " V |
+ 7|    B       ' C '   R   '   E |
+ 8|G O A T   D   E     Z I N   d |
+ 9|  U R A C I L S '   E   '     |
+10|  P I G   S       " T     "   |   Turn 0:
+11|    L   - R         T         |
+12|'   L -   A   G E N I I     ' |
+13|    A     T ' L '       -     |
+14|  -       E   A   "       -   |
+15|=     '   D   M       '     = |
+   ------------------------------
+
+{"level":"info","initialHashKey":386337752410212050,"time":"2023-03-24T23:18:25-04:00","message":"starting-zobrist-key"}
+{"level":"info","time":"2023-03-24T23:18:25-04:00","message":"-- Spread swing estimate found after 1 plies: 33.000000"}
+{"level":"info","time":"2023-03-24T23:18:25-04:00","message":" 1) 15A WEIRE."}
+{"level":"info","time":"2023-03-24T23:18:25-04:00","message":"-- Spread swing estimate found after 2 plies: 33.000000"}
+{"level":"info","time":"2023-03-24T23:18:25-04:00","message":" 1) 15A WEIRE."}
+{"level":"info","time":"2023-03-24T23:18:25-04:00","message":" 2) (Pass)"}
+{"level":"info","time":"2023-03-24T23:18:28-04:00","message":"-- Spread swing estimate found after 3 plies: 52.000000"}
+{"level":"info","time":"2023-03-24T23:18:28-04:00","message":" 1) 15B AIRE."}
+{"level":"info","time":"2023-03-24T23:18:28-04:00","message":" 2) (Pass)"}
+{"level":"info","time":"2023-03-24T23:18:28-04:00","message":" 3) A14 EW"}
+{"level":"info","time":"2023-03-24T23:18:31-04:00","message":"-- Spread swing estimate found after 4 plies: 52.000000"}
+{"level":"info","time":"2023-03-24T23:18:31-04:00","message":" 1) 15B AIRE."}
+{"level":"info","time":"2023-03-24T23:18:31-04:00","message":" 2) (Pass)"}
+{"level":"info","time":"2023-03-24T23:18:31-04:00","message":" 3) A14 EW"}
+{"level":"info","time":"2023-03-24T23:18:31-04:00","message":" 4) (Pass)"}
+{"level":"info","time":"2023-03-24T23:20:40-04:00","message":"-- Spread swing estimate found after 5 plies: 64.000000"}
+{"level":"info","time":"2023-03-24T23:20:40-04:00","message":" 1) 11E U."}
+{"level":"info","time":"2023-03-24T23:20:40-04:00","message":" 2) (Pass)"}
+{"level":"info","time":"2023-03-24T23:20:40-04:00","message":" 3) 15B AIRE."}
+{"level":"info","time":"2023-03-24T23:20:40-04:00","message":" 4) (Pass)"}
+{"level":"info","time":"2023-03-24T23:20:40-04:00","message":" 5) A14 EW"}
+{"level":"info","time":"2023-03-24T23:23:17-04:00","message":"-- Spread swing estimate found after 6 plies: 64.000000"}
+{"level":"info","time":"2023-03-24T23:23:17-04:00","message":" 1) 11E U."}
+{"level":"info","time":"2023-03-24T23:23:17-04:00","message":" 2) (Pass)"}
+{"level":"info","time":"2023-03-24T23:23:17-04:00","message":" 3) 15B AIRE."}
+{"level":"info","time":"2023-03-24T23:23:17-04:00","message":" 4) (Pass)"}
+{"level":"info","time":"2023-03-24T23:23:17-04:00","message":" 5) A14 EW"}
+{"level":"info","time":"2023-03-24T23:57:48-04:00","message":"-- Spread swing estimate found after 7 plies: 70.000000"}
+{"level":"info","time":"2023-03-24T23:57:48-04:00","message":" 1) 15E E."}
+{"level":"info","time":"2023-03-24T23:57:48-04:00","message":" 2) (Pass)"}
+{"level":"info","time":"2023-03-24T23:57:48-04:00","message":" 3) D14 UR"}
+{"level":"info","time":"2023-03-24T23:57:48-04:00","message":" 4) (Pass)"}
+{"level":"info","time":"2023-03-24T23:57:48-04:00","message":" 5) 15B AI..."}
+{"level":"info","time":"2023-03-24T23:57:48-04:00","message":" 6) (Pass)"}
+{"level":"info","time":"2023-03-24T23:57:48-04:00","message":" 7) A14 EW"}
+{"level":"info","time":"2023-03-25T00:37:27-04:00","message":"-- Spread swing estimate found after 8 plies: 70.000000"}
+{"level":"info","time":"2023-03-25T00:37:27-04:00","message":" 1) 15E E."}
+{"level":"info","time":"2023-03-25T00:37:27-04:00","message":" 2) (Pass)"}
+{"level":"info","time":"2023-03-25T00:37:27-04:00","message":" 3) D14 UR"}
+{"level":"info","time":"2023-03-25T00:37:27-04:00","message":" 4) (Pass)"}
+{"level":"info","time":"2023-03-25T00:37:27-04:00","message":" 5) 15B AI..."}
+{"level":"info","time":"2023-03-25T00:37:27-04:00","message":" 6) (Pass)"}
+{"level":"info","time":"2023-03-25T00:37:27-04:00","message":" 7) A14 EW"}
+{"level":"info","time":"2023-03-25T04:30:10-04:00","message":"-- Spread swing estimate found after 9 plies: 72.000000"}
+{"level":"info","time":"2023-03-25T04:30:10-04:00","message":" 1) 11J I."}
+{"level":"info","time":"2023-03-25T04:30:10-04:00","message":" 2) (Pass)"}
+{"level":"info","time":"2023-03-25T04:30:10-04:00","message":" 3) 15F .U."}
+{"level":"info","time":"2023-03-25T04:30:10-04:00","message":" 4) (Pass)"}
+{"level":"info","time":"2023-03-25T04:30:10-04:00","message":" 5) 11B A."}
+{"level":"info","time":"2023-03-25T04:30:10-04:00","message":" 6) (Pass)"}
+{"level":"info","time":"2023-03-25T04:30:10-04:00","message":" 7)  3F RE"}
+{"level":"info","time":"2023-03-25T04:30:10-04:00","message":" 8) (Pass)"}
+{"level":"info","time":"2023-03-25T04:30:10-04:00","message":" 9) 10I EW."}
+{"level":"info","time":"2023-03-25T08:44:07-04:00","message":"-- Spread swing estimate found after 10 plies: 72.000000"}
+{"level":"info","time":"2023-03-25T08:44:07-04:00","message":" 1) 11J I."}
+{"level":"info","time":"2023-03-25T08:44:07-04:00","message":" 2) (Pass)"}
+{"level":"info","time":"2023-03-25T08:44:07-04:00","message":" 3) 15F .U."}
+{"level":"info","time":"2023-03-25T08:44:07-04:00","message":" 4) (Pass)"}
+{"level":"info","time":"2023-03-25T08:44:07-04:00","message":" 5) 11B A."}
+{"level":"info","time":"2023-03-25T08:44:07-04:00","message":" 6) (Pass)"}
+{"level":"info","time":"2023-03-25T08:44:07-04:00","message":" 7)  3F RE"}
+{"level":"info","time":"2023-03-25T08:44:07-04:00","message":" 8) (Pass)"}
+{"level":"info","time":"2023-03-25T08:44:07-04:00","message":" 9) 10I EW."}
+{"level":"info","time":"2023-03-25T20:21:24-04:00","message":"-- Spread swing estimate found after 11 plies: 72.000000"}
+{"level":"info","time":"2023-03-25T20:21:24-04:00","message":" 1) 11J I."}
+{"level":"info","time":"2023-03-25T20:21:24-04:00","message":" 2) (Pass)"}
+{"level":"info","time":"2023-03-25T20:21:24-04:00","message":" 3) 15F .U."}
+{"level":"info","time":"2023-03-25T20:21:24-04:00","message":" 4) (Pass)"}
+{"level":"info","time":"2023-03-25T20:21:24-04:00","message":" 5) 11B A."}
+{"level":"info","time":"2023-03-25T20:21:24-04:00","message":" 6) (Pass)"}
+{"level":"info","time":"2023-03-25T20:21:24-04:00","message":" 7)  3F RE"}
+{"level":"info","time":"2023-03-25T20:21:24-04:00","message":" 8) (Pass)"}
+{"level":"info","time":"2023-03-25T20:21:24-04:00","message":" 9) 10I EW."}
+{"level":"info","time":"2023-03-26T08:24:47-04:00","message":"-- Spread swing estimate found after 12 plies: 72.000000"}
+{"level":"info","time":"2023-03-26T08:24:47-04:00","message":" 1) 11J I."}
+{"level":"info","time":"2023-03-26T08:24:47-04:00","message":" 2) (Pass)"}
+{"level":"info","time":"2023-03-26T08:24:47-04:00","message":" 3) 15F .U."}
+{"level":"info","time":"2023-03-26T08:24:47-04:00","message":" 4) (Pass)"}
+{"level":"info","time":"2023-03-26T08:24:47-04:00","message":" 5) 11B A."}
+{"level":"info","time":"2023-03-26T08:24:47-04:00","message":" 6) (Pass)"}
+{"level":"info","time":"2023-03-26T08:24:47-04:00","message":" 7)  3F RE"}
+{"level":"info","time":"2023-03-26T08:24:47-04:00","message":" 8) (Pass)"}
+{"level":"info","time":"2023-03-26T08:24:47-04:00","message":" 9) 10I EW."}
+{"level":"info","time-elapsed-sec":119182.060219869,"passprune-plays":3424041804,"time":"2023-03-26T08:24:47-04:00","message":"solve-returning"}
+Best sequence has a spread difference of 72
+Best sequence:
+1) 11J I.
+2) (Pass)
+3) 15F .U.
+4) (Pass)
+5) 11B A.
+6) (Pass)
+7)  3F RE
+8) (Pass)
+9) 10I EW.
