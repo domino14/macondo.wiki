@@ -60,4 +60,4 @@ Our pre-endgame solver should maybe have a mode select: guaranteed wins only, or
    ------------------------------
 ```
 
-if we solve the peg to endgame plies 6, it shows CCR as a winning draw. But you have to look deeper to see that it actually loses.
+if we solve the peg to endgame plies 6, it shows CCR as a winning draw for A(J)OWAN for example. But you have to look deeper to see that it actually loses.
