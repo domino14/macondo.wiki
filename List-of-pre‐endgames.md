@@ -1,3 +1,5 @@
+### Guaranteed vs likely wins
+
 Showing the need to solve the PEG on the bot side:
 
 
