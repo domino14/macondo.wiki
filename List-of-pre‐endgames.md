@@ -61,3 +61,33 @@ Our pre-endgame solver should maybe have a mode select: guaranteed wins only, or
 ```
 
 if we solve the peg to endgame plies 6, it shows CCR as a winning draw for A(J)OWAN for example. But you have to look deeper to see that it actually loses.
+
+### Another non-bag emptier
+
+`1T13/1W3Q9/VERB1U9/1E1OPIUM5C1/1LAWIN1I5O1/1Y3A1E5R1/7V4NO1/NOTArIZE1C2UN1/6ODAH2LA1/3TAHA2I2LED/2JUT4R2A1O/3G5P4D/3R3BrIEFING/3I5L4E/3K2DESYNES1M AEFGSTX/EEIORST 370/341 0 lex CSW19;`
+
+```
+
+   A B C D E F G H I J K L M N O                       Nigel           341
+   ------------------------------    ->                Eldar  AEFGSTX  370
+ 1|= T   '       =       '     = |
+ 2|  W       Q       "       -   |   Bag + unseen: (9)
+ 3|V E R B   U '   '       -     |
+ 4|' E   O P I U M       -   C ' |   E E I O O R R S T
+ 5|  L A W I N   I     -     O   |
+ 6|  Y       A   E   "       R   |
+ 7|    '       ' V '       N O   |
+ 8|N O T A r I Z E   C   ' U N = |
+ 9|    '       O D A H     L A   |
+10|  "   T A H A     I     L E D |   Turn 17:
+11|    J U T         R -   A   O |   Nigel played 11C J.T for 24 pts from a rac
+12|'     G       '   P   -     D |   k of EIJORTT
+13|    - R     ' B r I E F I N G |
+14|  -   I   "       L       - E |
+15|=     K     D E S Y N E S   M |
+   ------------------------------
+```
+
+XI 10I, AXE 6F and EX 6H win 70/72. The best bag-emptying moves only win 68/72. (They all block bingos at the left but allow TOREROS if EI is in the bag
+
+The X moves only lose if IE are in the bag, in that order. This is because we would draw the I and we can't outrun TOREROS. If we instead draw the E, we have FA(N)TEEGS.
