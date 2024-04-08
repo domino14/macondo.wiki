@@ -91,3 +91,33 @@ if we solve the peg to endgame plies 6, it shows CCR as a winning draw for A(J)O
 XI 10I, AXE 6F and EX 6H win 70/72. The best bag-emptying moves only win 68/72. (They all block bingos at the left but allow TOREROS if EI is in the bag
 
 The X moves only lose if IE are in the bag, in that order. This is because we would draw the I and we can't outrun TOREROS. If we instead draw the E, we have FA(N)TEEGS.
+
+### Yet another complex non-bag emptier
+
+`1AURICLE7/3U11/3R11/3A11/3LINGERED4/3I2R2MAVEN1/3S2UT6I/WIPER1BOO5N/7MY5G/7C5ZA/7O6T/3NOYADE2Q1Te/4FAX1FAJITAS/2DITHERS4V1/OPED6WHISK ?ABILOT/EEEEGNU 363/429 0 lex NWL18;`
+
+
+```
+   A B C D E F G H I J K L M N O     ->          JoshuaSokol  ?ABILOT  363
+   ------------------------------              JacksonSmylie           429
+ 1|= A U R I C L E       '     = |
+ 2|  -   U   "       "       -   |   Bag + unseen: (11)
+ 3|    - R     '   '       -     |
+ 4|'     A       '       -     ' |   E E E E G L N N O O U 
+ 5|      L I N G E R E D         |
+ 6|  "   I   " R     M A V E N   |
+ 7|    ' S     U T '       '   I |
+ 8|W I P E R   B O O     '     N |
+ 9|    '       ' M Y       '   G |
+10|  "       "   C   "       Z A |   Turn 18:
+11|        -     O     -       T |   JacksonSmylie played 15A OPED for 35 pts f
+12|'     N O Y A D E     Q   T e |   rom a rack of DEELNOP
+13|    -   F A X   F A J I T A S |
+14|  - D I T H E R S "       V   |
+15|O P E D       =     W H I S K |
+   ------------------------------
+```
+
+`13A BIO` here shows up as winning 0% of games. Even if we're just counting sure wins, this seems wrong. For example if we draw EGN, with a rack of AEGLNT? we have bingos in several spots that cannot be outrun by anything.
+
+If we turn off pass generation it gives us different results that may be more correct. We have to see what is happening here with passes and debug that.
