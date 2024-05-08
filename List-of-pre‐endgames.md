@@ -121,3 +121,39 @@ The X moves only lose if IE are in the bag, in that order. This is because we wo
 `13A BIO` here shows up as winning 0% of games. Even if we're just counting sure wins, this seems wrong. For example if we draw EGN, with a rack of AEGLNT? we have bingos in several spots that cannot be outrun by anything.
 
 If we turn off pass generation it gives us different results that may be more correct. We have to see what is happening here with passes and debug that.
+
+### A simpler non-bag emptier, but the answer is wrong
+
+`12BEN/9JUDOS1/11R1TE/7BRAVI2X/6QI3L2U/5P1OKA1L2L/5O1TOME3T/5U1AA1N1ORe/5R4G1FID/5I4R2Z1/3HIE4A1VAU/3IDS1P1FINO2/2TEE2OY1L1W2/2Y1MaRTENS4/GAGE3EW6 ACDINST/ACEEHIO 345/357 0 lex CSW21;`
+
+```
+   A B C D E F G H I J K L M N O                   alexkstan           357
+   ------------------------------    ->               KongCH  ACDINST  345
+ 1|=     '       =       ' B E N |
+ 2|  -       "       J U D O S   |   Bag + unseen: (9)
+ 3|    -       '   '     R - T E |
+ 4|'     -       B R A V I     X |   A C E E E H I N O 
+ 5|        -   Q I     - L     U |
+ 6|  "       P   O K A   L   " L |
+ 7|    '     O ' T O M E   '   T |
+ 8|=     '   U   A A   N ' O R e |
+ 9|    '     R '   '   G   F I D |
+10|  "       I       " R     Z   |   Turn 25:
+11|      H I E         A   V A U |   alexkstan played 11M .AU for 19 pts from a
+12|'     I D S   P   F I N O   ' |    rack of ACEHIOU
+13|    T E E   ' O Y   L   W     |
+14|  - Y   M a R T E N S     -   |
+15|G A G E       E W     '     = |
+   ------------------------------
+```
+
+(U)NICA is correctly spotted as the "best" play here by win% (counting ties as half wins). However, the excellent 11D (HIE)D is very incorrectly classified as a 0% win. It _should_ have the following stats:
+
+```
+W-L-T: 27-42-3
+Guaranteed Wins: 'H+A H+C H+E H+I H+N H+O O+A O+C O+E O+H O+I O+N E+C N+A N+C N+E N+H N+I N+O'
+Guaranteed Ties: 'E+H'
+Possible Losses: 'A+E A+O A+I A+N A+C A+H E+A E+E E+I E+N E+O I+C I+E I+H I+A I+N I+O C+E C+H C+I C+N C+O C+A'
+```
+
+In reality HIED might be even better because sometimes the opponent has to block column 1 or column 3 and might need to guess.
