@@ -1,6 +1,6 @@
 Macondo has a bug for pre-endgames where the pre-endgame has N tiles in the bag, and the pre-endgame play does not empty the bag.
 
-The following position elucidates the situation:
+The following CSW21 position elucidates the situation:
 
 ```
    A B C D E F G H I J K L M N O     ->              player1  ACDINST  345
