@@ -106,7 +106,7 @@ An even trickier potential situation. Assume that when we solve the 1-in-the-bag
 
 - Move 1 has a W-L-T record of 6-1-1  = 6.5 pts
 - Move 2 has a W-L-T record of 6-1-1  = 6.5 pts
-- Move 3 has a W-L-T record of 5-3-0  = 6.5 pts
+- Move 3 has a W-L-T record of 5-0-3  = 6.5 pts
 
 All other moves have fewer "points". In this case, if the first two moves win if the A is in the bag, but the third move ties if the A is in the bag, then we can't assume that (HIE)D would be a win for us if we made our best pre-endgame play after our opponent passed. We have to assume that we could pick move 3, since they're all tied in points, and that therefore (HIE)D should be counted as a guaranteed tie, at best.
 
