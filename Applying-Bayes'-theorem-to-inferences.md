@@ -24,6 +24,8 @@ The number of ways you can generate the specific leave / numbre of ways that man
 
 Example:
 
+```
+
    A B C D E F G H I J K L M N O               CésardelSolar            52
    ------------------------------    ->            KarlHigby  ELPRUUX   19
  1|=     '       =       '     = |
@@ -42,6 +44,8 @@ Example:
 14|  -       "       "       -   |
 15|=     '       =       '     = |
    ------------------------------
+
+```
 
 We want P(LUX leave | PURGE was the play).
 
