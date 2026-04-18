@@ -23,6 +23,8 @@ The following CSW21 position elucidates the situation:
    ------------------------------
 ```
 
+CGP: ``` load cgp 12BEN/9JUDOS1/11R1TE/7BRAVI2X/6QI3L2U/5P1OKA1L2L/5O1TOME3T/5U1AA1N1ORe/5R4G1FID/5I4R2Z1/3HIE4A1VAU/3IDS1P1FINO2/2TEE2OY1L1W2/2Y1MaRTENS4/GAGE3EW6 ACDINST/ 345/357 0 lex CSW21;```
+
 We wish to analyze the play 11C (HIE)D. Macondo plays this for us, then tries every possible play for our opponent, for every permutation of tiles that they could hold. Then, when it's our turn again, it solves all possible endgames, and then tallies the results. This part seemingly works fine.
 
 ### A specific situation: H and A are in the bag, in that order
